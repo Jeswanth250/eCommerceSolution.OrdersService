@@ -1,0 +1,21 @@
+# This is a generated file. Not intended for manual editing.
+services:
+  apigateway:
+    build:
+      context: "/Users/jeswanth/Udemy/MicroServices/eCommerceSolution.OrdersMicroservice.API"
+      dockerfile: "ApiGateway/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net8.0/ApiGateway.dll"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "apigateway:dev"
+    ports: []
+    volumes:
+    - "/Users/jeswanth/Udemy/MicroServices/eCommerceSolution.OrdersMicroservice.API/ApiGateway:/app:rw"
+    - "/Users/jeswanth/Udemy/MicroServices/eCommerceSolution.OrdersMicroservice.API:/src:rw"
+    - "/Users/jeswanth/.nuget/packages:/home/app/.nuget/packages"
+    working_dir: "/app"

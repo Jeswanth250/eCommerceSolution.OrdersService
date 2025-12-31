@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "s76qb6sNaiU=",
+  "success": true,
+  "projectFilePath": "/Users/jeswanth/Udemy/MicroServices/eCommerceSolution.OrdersMicroservice.API/ApiGateway/ApiGateway.csproj",
+  "expectedPackageFiles": [
+    "/Users/jeswanth/.nuget/packages/fluentvalidation/11.11.0/fluentvalidation.11.11.0.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/ipaddressrange/6.2.0/ipaddressrange.6.2.0.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/microsoft.aspnetcore.jsonpatch/8.0.15/microsoft.aspnetcore.jsonpatch.8.0.15.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/microsoft.aspnetcore.middlewareanalysis/8.0.15/microsoft.aspnetcore.middlewareanalysis.8.0.15.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/microsoft.aspnetcore.mvc.newtonsoftjson/8.0.15/microsoft.aspnetcore.mvc.newtonsoftjson.8.0.15.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/microsoft.csharp/4.7.0/microsoft.csharp.4.7.0.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/microsoft.extensions.diagnosticadapter/3.1.32/microsoft.extensions.diagnosticadapter.3.1.32.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/newtonsoft.json.bson/1.0.2/newtonsoft.json.bson.1.0.2.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/ocelot/24.0.1/ocelot.24.0.1.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/ocelot.provider.polly/24.0.0/ocelot.provider.polly.24.0.0.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/polly/8.5.2/polly.8.5.2.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/polly.core/8.5.2/polly.core.8.5.2.nupkg.sha512",
+    "/Users/jeswanth/.nuget/packages/system.diagnostics.diagnosticsource/4.7.1/system.diagnostics.diagnosticsource.4.7.1.nupkg.sha512"
+  ],
+  "logs": []
+}
